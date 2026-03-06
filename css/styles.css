@@ -19,7 +19,7 @@ body {
   padding: 0 2rem;
   background-color: #ffd6e7;
   border-bottom: 4px solid #fff0f6;
-  font-size: 1.2rem;
+  font-size: 1rem;
 }
 
 #navbar a {
@@ -50,8 +50,10 @@ main {
 }
 
 #main-container {
+  position: relative;
   width: 90%;
   max-width: 700px;
+  min-height: 320px;
   padding: 3rem;
   background-color: #fff0f6;
   border-radius: 25px;
@@ -70,6 +72,8 @@ main {
   display: flex;
   justify-content: center;
   gap: 2rem;
+  align-items: center;
+  min-height: 80px;
 }
 
 button {
@@ -85,18 +89,21 @@ button {
   background-color: #28a745;
   color: #fff;
   font-weight: 500;
+  position: relative;
+  z-index: 10;
+  transition: transform 0.3s ease;
 }
 
 #no {
   background-color: #dc3545;
   color: white;
   font-weight: 500;
+  transition: left 0.15s ease, top 0.15s ease;
 }
 
 button:hover {
-  transform: scale(1.05) translateY(-2px);
+  filter: brightness(1.1);
 }
-
 
 #message {
   min-height: 2rem;
